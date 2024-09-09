@@ -1,4 +1,4 @@
-# Welcome to the Resume Extractor Wiki!
+# Welcome to the Resume AI Extractor Wiki!
 
 Resume Extractor is an AI-powered tool designed to extract key information from resume PDFs. This wiki provides detailed information about the project, its features, and how to use it.
 
